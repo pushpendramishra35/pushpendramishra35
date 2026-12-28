@@ -4,7 +4,7 @@ Lead Software Engineer focused on React Native, ReactJS, TypeScript, iOS, fronte
 
 - Portfolio: [pushpendramishra35.github.io/aboutme](https://pushpendramishra35.github.io/aboutme/)
 - Email: [pushpendramishra35@gmail.com](mailto:pushpendramishra35@gmail.com)
-- LinkedIn: [pushpendra-mishra-53b133b3](https://www.linkedin.com/in/pushpendra-mishra-53b133b3/)
+- LinkedIn: [pushpendramishradev](https://www.linkedin.com/in/pushpendramishradev/)
 
 ## About
 
@@ -25,6 +25,31 @@ I work across mobile and frontend engineering with experience spanning iOS, Reac
 - Firebase: Firestore, Dynamic Links, Crashlytics, App Distribution
 - Delivery: GitHub, Bitbucket, Azure Repo, CI/CD, Jest
 - Architecture: MVVM, MVC, reusable components, UML, performance optimization
+
+## Featured engineering projects
+
+Original public samples you can inspect and run. Built to show how I approach reliability, TypeScript APIs, and failure recovery.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/pushpendramishra35/fieldops-mobile">FieldOps Mobile ↗</a></h3>
+<a href="https://github.com/pushpendramishra35/fieldops-mobile"><img src="https://raw.githubusercontent.com/pushpendramishra35/fieldops-mobile/main/docs/screenshots/desktop.png" alt="FieldOps work-order dashboard with offline inspection workflow" width="100%" /></a>
+<p>Offline field inspections that survive restarts. Persisted photos, safe retries, explicit conflict resolution, and a sync desk that waits for server confirmation.</p>
+<p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
+<p><a href="https://github.com/pushpendramishra35/fieldops-mobile">Repository</a> · <a href="https://github.com/pushpendramishra35/fieldops-mobile#run-the-demo">Run the demo</a> · <a href="https://github.com/pushpendramishra35/fieldops-mobile/blob/main/docs/verification.md">Validation</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/pushpendramishra35/offline-diagnostics">Offline Diagnostics ↗</a></h3>
+<a href="https://github.com/pushpendramishra35/offline-diagnostics"><img src="https://raw.githubusercontent.com/pushpendramishra35/offline-diagnostics/main/docs/screenshots/workbench.jpg" alt="Offline Diagnostics event timeline and payload-free support report" width="100%" /></a>
+<p>A small observer for offline queues. Bounded history, typed states, and safe support reports without queued payloads or original operation IDs.</p>
+<p><code>TypeScript</code> <code>ESM + CommonJS</code> <code>React adapter</code></p>
+<p><a href="https://github.com/pushpendramishra35/offline-diagnostics">Repository</a> · <a href="https://github.com/pushpendramishra35/offline-diagnostics#try-it">Run the workbench</a> · <a href="https://github.com/pushpendramishra35/offline-diagnostics/blob/main/docs/verification.md">Validation</a></p>
+</td>
+</tr>
+</table>
+
+These are engineering samples with synthetic data, not client deployments. The library is source-distributed on GitHub; native device checks for FieldOps are documented separately.
 
 ## Selected Public Proof
 
