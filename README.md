@@ -25,14 +25,14 @@ Original public samples you can inspect and run. Built to show how I approach re
 <a href="https://github.com/pushpendramishra35/fieldops-mobile"><img src="https://raw.githubusercontent.com/pushpendramishra35/fieldops-mobile/main/docs/screenshots/desktop.png" alt="FieldOps work-order dashboard with offline inspection workflow" width="100%" /></a>
 <p>Offline field inspections that survive restarts. Persisted photos, safe retries, explicit conflict resolution, and a sync desk that waits for server confirmation.</p>
 <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
-<p><a href="https://github.com/pushpendramishra35/fieldops-mobile">Repository</a> · <a href="https://github.com/pushpendramishra35/fieldops-mobile#run-the-demo">Run the demo</a> · <a href="https://github.com/pushpendramishra35/fieldops-mobile/blob/main/docs/verification.md">Validation</a></p>
+<p><a href="https://github.com/pushpendramishra35/fieldops-mobile">Repository</a> · <a href="https://github.com/pushpendramishra35/fieldops-mobile#run-the-demo">Demo &amp; setup</a> · <a href="https://github.com/pushpendramishra35/fieldops-mobile/blob/main/docs/verification.md">Validation</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/pushpendramishra35/offline-diagnostics">Offline Diagnostics ↗</a></h3>
 <a href="https://github.com/pushpendramishra35/offline-diagnostics"><img src="https://raw.githubusercontent.com/pushpendramishra35/offline-diagnostics/main/docs/screenshots/workbench.jpg" alt="Offline Diagnostics event timeline and payload-free support report" width="100%" /></a>
 <p>A small observer for offline queues. Bounded history, typed states, and safe support reports without queued payloads or original operation IDs.</p>
 <p><code>TypeScript</code> <code>ESM + CommonJS</code> <code>React adapter</code></p>
-<p><a href="https://github.com/pushpendramishra35/offline-diagnostics">Repository</a> · <a href="https://github.com/pushpendramishra35/offline-diagnostics#try-it">Run the workbench</a> · <a href="https://github.com/pushpendramishra35/offline-diagnostics/blob/main/docs/verification.md">Validation</a></p>
+<p><a href="https://github.com/pushpendramishra35/offline-diagnostics">Repository</a> · <a href="https://github.com/pushpendramishra35/offline-diagnostics#try-it">Workbench &amp; setup</a> · <a href="https://github.com/pushpendramishra35/offline-diagnostics/blob/main/docs/verification.md">Validation</a></p>
 </td>
 </tr>
 </table>
