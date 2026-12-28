@@ -1,30 +1,18 @@
 # Pushpendra Mishra
 
-Lead Software Engineer focused on React Native, ReactJS, TypeScript, iOS, frontend architecture, app stabilization, and dependable product delivery.
+Lead Software Engineer working across React Native, native iOS, and React with TypeScript. I help teams improve products that need to keep shipping while the difficult engineering happens underneath.
 
 - Portfolio: [pushpendramishra35.github.io/aboutme](https://pushpendramishra35.github.io/aboutme/)
 - Email: [pushpendramishra35@gmail.com](mailto:pushpendramishra35@gmail.com)
 - LinkedIn: [pushpendramishradev](https://www.linkedin.com/in/pushpendramishradev/)
 
-## About
+## How I work
 
-I work across mobile and frontend engineering with experience spanning iOS, React Native, and ReactJS since 2015. My strongest areas are product engineering, application stabilization, reusable UI systems, release-aware delivery, performance improvement, API and SDK integration, and technical ownership across mobile and web workflows.
+I start by reproducing the problem and understanding who it affects. From there, I prefer changes a team can review, test, and release with confidence. My experience spans mobile and web since 2015, including technical leadership, native integrations, app modernization, and store delivery.
 
-## What I Do Best
+I enjoy making an unfamiliar codebase easier for the next engineer to work in. That means explaining trade-offs, testing risky behavior, and leaving a usable release process alongside the code.
 
-- Build and improve React Native application features with reliable release support.
-- Design ReactJS and TypeScript frontends with clear routing, reusable components, and maintainable state handling.
-- Stabilize inherited apps by reproducing issues, prioritizing risk, and reducing release blockers.
-- Support teams through code review, technical planning, delivery guidance, and practical engineering standards.
-
-## Core Stack
-
-- Mobile: React Native, iOS, Swift, Objective-C
-- Frontend: ReactJS, TypeScript, JavaScript, HTML, CSS, Material UI
-- State and APIs: Redux, Redux Thunk, GraphQL, Apollo, REST APIs, JSON
-- Firebase: Firestore, Dynamic Links, Crashlytics, App Distribution
-- Delivery: GitHub, Bitbucket, Azure Repo, CI/CD, Jest
-- Architecture: MVVM, MVC, reusable components, UML, performance optimization
+**Working stack:** React Native · React · TypeScript · Swift · Objective-C · Kotlin · Next.js · GraphQL · Firebase · Fastlane
 
 ## Featured engineering projects
 
@@ -58,14 +46,11 @@ These are engineering samples with synthetic data, not client deployments. The l
 - [TypeScript dashboard architecture](https://pushpendramishra35.github.io/aboutme/case-studies/react-dashboard-architecture.html)
 - [Reusable component system](https://pushpendramishra35.github.io/aboutme/case-studies/reusable-component-system.html)
 
-## Current Focus
-
-- React Native reliability and release workflows
-- ReactJS and TypeScript frontend architecture
-- Mobile performance and debugging
-- Firebase, GraphQL, and third-party SDK integration
-- Clean delivery, maintainable code, and strong collaboration
-
 ## Contact
 
-I am open to remote full-time, contract, and product engineering opportunities involving React Native, ReactJS, mobile app delivery, frontend architecture, and technical leadership.
+I’m open to remote senior and lead engineering roles, and focused contract projects.
+
+- **For a role:** tell me about the team, product stage, and what I would own.
+- **For a project:** share the problem, current stack, and any delivery constraints. We can define a useful first milestone.
+
+[Email me](mailto:pushpendramishra35@gmail.com) · [Read my résumé](https://pushpendramishra35.github.io/aboutme/resume.html)
