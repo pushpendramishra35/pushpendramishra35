@@ -2,6 +2,8 @@
 
 Lead Software Engineer working across React Native, native iOS, and React with TypeScript. I help teams improve products that need to keep shipping while the difficult engineering happens underneath.
 
+**Open to remote senior/lead roles and focused contract projects.** Based in Indore, India (IST), with EU/US overlap.
+
 - Portfolio: [pushpendramishra35.github.io/aboutme](https://pushpendramishra35.github.io/aboutme/)
 - Email: [pushpendramishra35@gmail.com](mailto:pushpendramishra35@gmail.com)
 - LinkedIn: [pushpendramishradev](https://www.linkedin.com/in/pushpendramishradev/)
@@ -13,6 +15,14 @@ I start by reproducing the problem and understanding who it affects. From there,
 I enjoy making an unfamiliar codebase easier for the next engineer to work in. That means explaining trade-offs, testing risky behavior, and leaving a usable release process alongside the code.
 
 **Working stack:** React Native · React · TypeScript · Swift · Objective-C · Kotlin · Next.js · GraphQL · Firebase · Fastlane
+
+## Selected production work
+
+Non-confidential write-ups of work I delivered on production products; the public samples below are separate projects.
+
+- [Modernizing a live React Native app from 0.62 to 0.77.2](https://pushpendramishra35.github.io/aboutme/case-studies/react-native-modernization.html) — incremental migration, native compatibility and release continuity.
+- [Release turnaround from two days to two hours](https://pushpendramishra35.github.io/aboutme/case-studies/release-automation.html) — Fastlane builds, signing and store delivery on CI.
+- [Leading mobile teams](https://pushpendramishra35.github.io/aboutme/case-studies/leading-mobile-teams.html) — hands-on delivery, code review and release standards across banking and connected hardware.
 
 ## Featured engineering projects
 
@@ -71,7 +81,7 @@ Original public samples you can inspect and run. Built to show how I approach re
 
 These are engineering samples with synthetic data, not client deployments. The library is source-distributed on GitHub; native device checks for FieldOps are documented separately.
 
-## Selected Public Proof
+## Engineering notes
 
 - [React Native stabilization checklist](https://pushpendramishra35.github.io/aboutme/case-studies/react-native-stabilization.html)
 - [EAS build and update workflow](https://pushpendramishra35.github.io/aboutme/case-studies/eas-release-workflow.html)
@@ -80,7 +90,7 @@ These are engineering samples with synthetic data, not client deployments. The l
 
 ## Contact
 
-I’m open to remote senior and lead engineering roles, and focused contract projects.
+A short note about the product and the work is a useful place to start.
 
 - **For a role:** tell me about the team, product stage, and what I would own.
 - **For a project:** share the problem, current stack, and any delivery constraints. We can define a useful first milestone.
