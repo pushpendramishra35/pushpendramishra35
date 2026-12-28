@@ -20,6 +20,22 @@ Original public samples you can inspect and run. Built to show how I approach re
 
 <table>
 <tr>
+<td>
+<h3><a href="https://github.com/pushpendramishra35/memberpass">MemberPass ↗</a></h3>
+<p><strong>A calm interface. Careful subscription logic.</strong></p>
+<p>A studio membership web app with server-confirmed checkout, cancellation and resumption, purchase restoration, and an event inspector for duplicate or late notifications.</p>
+<a href="https://github.com/pushpendramishra35/memberpass/blob/main/docs/screenshots/desktop.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/memberpass/main/docs/screenshots/desktop.jpg" alt="MemberPass desktop app with membership pass, studio photograph and plan comparison" width="74%" /></a>
+<a href="https://github.com/pushpendramishra35/memberpass/blob/main/docs/screenshots/mobile.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/memberpass/main/docs/screenshots/mobile.jpg" alt="MemberPass mobile membership dashboard" width="23%" /></a>
+<p><code>React</code> <code>TypeScript</code> <code>Fastify</code> <code>SQLite</code></p>
+<p>28 automated tests · GitHub CI · desktop and mobile browser checks</p>
+<p><a href="https://github.com/pushpendramishra35/memberpass">Repository</a> · <a href="https://github.com/pushpendramishra35/memberpass#run-the-demo">Demo &amp; setup</a> · <a href="https://github.com/pushpendramishra35/memberpass/blob/main/docs/verification.md">Validation</a></p>
+<p><sub>Local web demo with simulated purchases and provider events. No real charges or native store integration.</sub></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/pushpendramishra35/fieldops-mobile">FieldOps Mobile ↗</a></h3>
 <a href="https://github.com/pushpendramishra35/fieldops-mobile"><img src="https://raw.githubusercontent.com/pushpendramishra35/fieldops-mobile/main/docs/screenshots/desktop.png" alt="FieldOps work-order dashboard with offline inspection workflow" width="100%" /></a>
