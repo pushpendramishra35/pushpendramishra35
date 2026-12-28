@@ -16,7 +16,23 @@ I enjoy making an unfamiliar codebase easier for the next engineer to work in. T
 
 ## Featured engineering projects
 
-Original public samples you can inspect and run. Built to show how I approach reliability, TypeScript APIs, and failure recovery.
+Original public samples you can inspect and run. Built to show how I approach reliability, TypeScript APIs, failure recovery, and release decisions.
+
+<table>
+<tr>
+<td>
+<h3><a href="https://github.com/pushpendramishra35/releaselens">ReleaseLens ↗</a></h3>
+<p><strong>Know what’s missing before a release.</strong></p>
+<p>A release-evidence workbench that flags missing, stale, and wrong-scope checks. Compare candidates, export clear reports, and verify local artifact files with a CLI powered by the same TypeScript core.</p>
+<a href="https://github.com/pushpendramishra35/releaselens/blob/main/docs/screenshots/desktop.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/pushpendramishra35/main/assets/releaselens-desktop.jpg" alt="ReleaseLens desktop dashboard with release checks, missing evidence and a check inspector" width="74%" /></a>
+<a href="https://github.com/pushpendramishra35/releaselens/blob/main/docs/screenshots/mobile.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/pushpendramishra35/main/assets/releaselens-mobile.jpg" alt="ReleaseLens mobile dashboard with candidate selection and evidence review" width="23%" /></a>
+<p><code>TypeScript</code> <code>React</code> <code>Node.js</code></p>
+<p>38 automated tests · passing GitHub CI · desktop and mobile browser checks</p>
+<p><a href="https://pushpendramishra35.github.io/releaselens/">Live demo</a> · <a href="https://github.com/pushpendramishra35/releaselens">Repository</a> · <a href="https://github.com/pushpendramishra35/releaselens/blob/main/docs/verification.md">Validation</a></p>
+<p><sub>Synthetic demo evidence. Coverage supports review; it does not approve deployments. CLI available in the repo; no npm registry release.</sub></p>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
