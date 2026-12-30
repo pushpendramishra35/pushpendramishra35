@@ -67,7 +67,7 @@ Original public samples you can inspect and run. Built to show how I approach re
 <a href="https://pushpendramishra35.github.io/aboutme/demos/fieldops/"><img src="https://raw.githubusercontent.com/pushpendramishra35/aboutme/main/assets/projects/fieldops-desktop.png" alt="FieldOps work-order dashboard with offline inspection workflow" width="100%" /></a>
 <p>Offline field inspections that survive restarts. Persisted photos, safe retries, explicit conflict resolution, and a sync desk that waits for server confirmation.</p>
 <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
-<p><a href="https://pushpendramishra35.github.io/aboutme/demos/fieldops/">Live demo</a></p>
+<p><a href="https://pushpendramishra35.github.io/aboutme/demos/fieldops/">Live demo</a> · <a href="https://pushpendramishra35.github.io/aboutme/demos/fieldops/handover/">Home inspection with a live report</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/pushpendramishra35/offline-diagnostics">Offline Diagnostics ↗</a></h3>
