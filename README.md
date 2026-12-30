@@ -47,15 +47,15 @@ Original public samples you can inspect and run. Built to show how I approach re
 <table>
 <tr>
 <td>
-<h3><a href="https://github.com/pushpendramishra35/memberpass">MemberPass ↗</a></h3>
+<h3><a href="https://pushpendramishra35.github.io/aboutme/demos/memberpass/">MemberPass ↗</a></h3>
 <p><strong>A calm interface. Careful subscription logic.</strong></p>
 <p>A studio membership web app with server-confirmed checkout, cancellation and resumption, purchase restoration, and an event inspector for duplicate or late notifications.</p>
-<a href="https://github.com/pushpendramishra35/memberpass/blob/main/docs/screenshots/desktop.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/memberpass/main/docs/screenshots/desktop.jpg" alt="MemberPass desktop app with membership pass, studio photograph and plan comparison" width="74%" /></a>
-<a href="https://github.com/pushpendramishra35/memberpass/blob/main/docs/screenshots/mobile.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/memberpass/main/docs/screenshots/mobile.jpg" alt="MemberPass mobile membership dashboard" width="23%" /></a>
+<a href="https://pushpendramishra35.github.io/aboutme/demos/memberpass/"><img src="https://raw.githubusercontent.com/pushpendramishra35/aboutme/main/assets/projects/memberpass-desktop.jpg" alt="MemberPass desktop app with membership pass, studio photograph and plan comparison" width="74%" /></a>
+<a href="https://pushpendramishra35.github.io/aboutme/demos/memberpass/"><img src="https://raw.githubusercontent.com/pushpendramishra35/aboutme/main/assets/projects/memberpass-mobile.jpg" alt="MemberPass mobile membership dashboard" width="23%" /></a>
 <p><code>React</code> <code>TypeScript</code> <code>Fastify</code> <code>SQLite</code></p>
-<p>28 automated tests · GitHub CI · desktop and mobile browser checks</p>
-<p><a href="https://github.com/pushpendramishra35/memberpass">Repository</a> · <a href="https://github.com/pushpendramishra35/memberpass#run-the-demo">Demo &amp; setup</a> · <a href="https://github.com/pushpendramishra35/memberpass/blob/main/docs/verification.md">Validation</a></p>
-<p><sub>Local web demo with simulated purchases and provider events. No real charges or native store integration.</sub></p>
+<p>34 automated tests · desktop and mobile browser checks</p>
+<p><a href="https://pushpendramishra35.github.io/aboutme/demos/memberpass/">Live demo</a></p>
+<p><sub>Purchases and provider events are simulated. No real charges or native store integration. The live demo runs entirely in your browser.</sub></p>
 </td>
 </tr>
 </table>
@@ -63,11 +63,11 @@ Original public samples you can inspect and run. Built to show how I approach re
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/pushpendramishra35/fieldops-mobile">FieldOps Mobile ↗</a></h3>
-<a href="https://github.com/pushpendramishra35/fieldops-mobile"><img src="https://raw.githubusercontent.com/pushpendramishra35/fieldops-mobile/main/docs/screenshots/desktop.png" alt="FieldOps work-order dashboard with offline inspection workflow" width="100%" /></a>
+<h3><a href="https://pushpendramishra35.github.io/aboutme/demos/fieldops/">FieldOps Mobile ↗</a></h3>
+<a href="https://pushpendramishra35.github.io/aboutme/demos/fieldops/"><img src="https://raw.githubusercontent.com/pushpendramishra35/aboutme/main/assets/projects/fieldops-desktop.png" alt="FieldOps work-order dashboard with offline inspection workflow" width="100%" /></a>
 <p>Offline field inspections that survive restarts. Persisted photos, safe retries, explicit conflict resolution, and a sync desk that waits for server confirmation.</p>
 <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
-<p><a href="https://github.com/pushpendramishra35/fieldops-mobile">Repository</a> · <a href="https://github.com/pushpendramishra35/fieldops-mobile#run-the-demo">Demo &amp; setup</a> · <a href="https://github.com/pushpendramishra35/fieldops-mobile/blob/main/docs/verification.md">Validation</a></p>
+<p><a href="https://pushpendramishra35.github.io/aboutme/demos/fieldops/">Live demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/pushpendramishra35/offline-diagnostics">Offline Diagnostics ↗</a></h3>
@@ -79,7 +79,7 @@ Original public samples you can inspect and run. Built to show how I approach re
 </tr>
 </table>
 
-These are engineering samples with synthetic data, not client deployments. The library is source-distributed on GitHub; native device checks for FieldOps are documented separately.
+These are engineering samples with synthetic data, not client deployments. The library is source-distributed on GitHub.
 
 ## Engineering notes
 
