@@ -31,6 +31,22 @@ Original public samples you can inspect and run. Built to show how I approach re
 <table>
 <tr>
 <td>
+<h3><a href="https://pushpendramishra35.github.io/settledesk-demo/">SettleDesk ↗</a></h3>
+<p><strong>Money in. Clarity out.</strong></p>
+<p>A merchant workbench I built to make payment states easier to follow. Collect invoices, separate pending funds from spendable balances, issue partial refunds, and recover failed payouts without losing the audit trail.</p>
+<a href="https://github.com/pushpendramishra35/settledesk-demo/blob/main/docs/screenshots/desktop.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/pushpendramishra35/main/assets/settledesk-desktop.jpg" alt="SettleDesk desktop merchant workbench with balances, payment volume and settlement recovery" width="74%" /></a>
+<a href="https://github.com/pushpendramishra35/settledesk-demo/blob/main/docs/screenshots/mobile-sheet.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/pushpendramishra35/main/assets/settledesk-mobile.jpg" alt="SettleDesk mobile payment details and refund bottom sheet" width="23%" /></a>
+<p><code>TypeScript</code> <code>React</code> <code>IndexedDB</code></p>
+<p>35 public demo tests · passing GitHub CI · desktop and mobile browser checks</p>
+<p><a href="https://pushpendramishra35.github.io/settledesk-demo/">Live demo</a> · <a href="https://github.com/pushpendramishra35/settledesk-demo">Demo source</a> · <a href="https://github.com/pushpendramishra35/settledesk-demo/blob/main/docs/demo.md">Walkthrough</a></p>
+<p><sub>Synthetic USD transactions. Public browser demo; full development source is private.</sub></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 <h3><a href="https://github.com/pushpendramishra35/releaselens">ReleaseLens ↗</a></h3>
 <p><strong>Know what’s missing before a release.</strong></p>
 <p>A release-evidence workbench that flags missing, stale, and wrong-scope checks. Compare candidates, export clear reports, and verify local artifact files with a CLI powered by the same TypeScript core.</p>
