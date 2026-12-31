@@ -53,8 +53,8 @@ Original engineering samples with public demos. Built to show how I approach mob
 <a href="https://github.com/pushpendramishra35/settledesk-demo/blob/main/docs/screenshots/desktop.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/pushpendramishra35/main/assets/settledesk-desktop.jpg" alt="SettleDesk desktop merchant workbench with balances, payment volume and settlement recovery" width="74%" /></a>
 <a href="https://github.com/pushpendramishra35/settledesk-demo/blob/main/docs/screenshots/mobile-sheet.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/pushpendramishra35/main/assets/settledesk-mobile.jpg" alt="SettleDesk mobile payment details and refund bottom sheet" width="23%" /></a>
 <p><code>TypeScript</code> <code>React</code> <code>IndexedDB</code></p>
-<p>35 public demo tests · passing GitHub CI · desktop and mobile browser checks</p>
-<p><a href="https://pushpendramishra35.github.io/settledesk-demo/">Live demo</a> · <a href="https://github.com/pushpendramishra35/settledesk-demo">Demo source</a> · <a href="https://github.com/pushpendramishra35/settledesk-demo/blob/main/docs/demo.md">Walkthrough</a></p>
+<p>35 automated tests · passing GitHub CI · desktop and mobile browser checks</p>
+<p><a href="https://pushpendramishra35.github.io/settledesk-demo/">Live demo</a> · <a href="https://github.com/pushpendramishra35/settledesk-demo">Demo overview</a> · <a href="https://github.com/pushpendramishra35/settledesk-demo/blob/main/docs/demo.md">Walkthrough</a></p>
 <p><sub>Synthetic USD transactions. Public browser demo; full development source is private.</sub></p>
 </td>
 </tr>
