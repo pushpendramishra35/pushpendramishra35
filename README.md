@@ -26,7 +26,23 @@ Non-confidential write-ups of work I delivered on production products; the publi
 
 ## Featured engineering projects
 
-Original public samples you can inspect and run. Built to show how I approach reliability, TypeScript APIs, failure recovery, and release decisions.
+Original engineering samples with public demos. Built to show how I approach mobile products, reliability, TypeScript APIs, and failure recovery.
+
+<table>
+<tr>
+<td>
+<h3><a href="https://pushpendramishra35.github.io/staypaw-demo/">StayPaw ↗</a></h3>
+<p><strong>Good days. Happy stays.</strong></p>
+<p>I built StayPaw around the whole stay: booking and deposits, care updates that survive a restart, and an authorized pickup. Customers, staff and managers share the same typed workflow in an Expo monorepo.</p>
+<a href="https://github.com/pushpendramishra35/staypaw-demo/blob/main/docs/screenshots/home-desktop.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/pushpendramishra35/main/assets/staypaw-desktop.jpg" alt="StayPaw desktop home with a 3D pet diorama and saved reservation" width="74%" /></a>
+<a href="https://github.com/pushpendramishra35/staypaw-demo/blob/main/docs/screenshots/mobile-booking.jpg"><img src="https://raw.githubusercontent.com/pushpendramishra35/pushpendramishra35/main/assets/staypaw-mobile.jpg" alt="StayPaw Expo mobile booking sheet with pet selection, dates and quoted pricing" width="23%" /></a>
+<p><code>Expo</code> <code>React Native</code> <code>TypeScript</code> <code>SQLite</code></p>
+<p>46 automated tests · passing CI · Android and iOS bundle exports</p>
+<p><a href="https://pushpendramishra35.github.io/staypaw-demo/">Live demo</a> · <a href="https://github.com/pushpendramishra35/staypaw-demo#try-every-perspective">Demo overview</a></p>
+<p><sub>Test-only stays and payments. Public Expo Web demo; full source is private. Native-device QA remains.</sub></p>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
